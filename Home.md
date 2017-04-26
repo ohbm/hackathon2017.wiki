@@ -16,3 +16,11 @@ Katja Heuer & Roberto Toro <br>
 This project aims at creating bidirectional jupyter widgets for neuroimaging, bringing your results into a 2D or 3D interactive canvas, and being able to communicate selected data back to your code. <br>
 
 Join our channel #jydgets on the brainhack slack channel :)
+
+# Multivariate analyses and resampling inference for neuroimaging in R (MARINeR) <br>
+Jenny Rieck & Derek Beaton <br>
+MARINeR is an R-package designed for multivariate analyses with resampling inference testing for neuroimaging data (fMRI; fMRI + behavior; fMRI + structure). All multivariate techniques are based on the singular value decomposition, including PCA, MDS, PLS, and MFA. Resampling strategies will include permutation, bootstrap, and split-half resampling.
+
+Our current repository lives @ https://github.com/derekbeaton/BrainHack_TO_2017 
+
+Join our slack channel #mariner for updates!
