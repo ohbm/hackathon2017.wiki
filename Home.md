@@ -35,4 +35,4 @@ The current repository for this project lives @ https://github.com/gkiar/clowder
 
 The current Dropbox Paper (aka Hackpad) file containing a project description, plan of attack, contributors and more lives @ https://paper.dropbox.com/doc/Clowder-WVCurcGb9jHSZRiUlSILd
 
-Join our slack channel #clowder to get involved!
+Join our slack channel [#clowder](brainhack.slack.com/messages/clowder) to get involved!
