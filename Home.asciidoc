@@ -72,3 +72,8 @@ Objective of the Project:
 
 We will be using some pre-defined atlases on FBIRN Phase II Data repository. With due acknowledgment, I have attached the PreProcessed(Direct Normalisation upto smoothing) Auditory Oddball task dataset for 4 runs of 1.5T fMRI dataset of 34 schizophrenic and 34 healthy subjects. Also attached the Contrast Maps for each run of the data after applying GLM approach.
 Repository with data and atlas can be found here: https://github.com/IndraChatterjee/fMRI-ROI-analysis-of-Schizophrenia 
+
+# Atlas of the subcortical auditory system
+Kevin Sitek
+
+The overall goal of this project is to improve structural, functional, and diffusion tractography definitions of subcortical auditory pathway structures and connections. To do this, we aim to develop an atlas of these structures based on high resolution, high quality anatomical MRI and test it on publicly available data sets.
