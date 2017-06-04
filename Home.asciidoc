@@ -86,3 +86,9 @@ The overall goal of this project is to improve structural, functional, and diffu
 Jason Kai
 
 This project seeks to extend the current functionality of MRIQC, originally developed by the Poldrack Lab, which provides image quality metrics (IQMs) for structural T1-weighted and functional MR images. DWIQC aims to evaluate diffusion weighted images and report on analogous IQMs for these images. This project will be implemented following that of MRIQC - a Nipype workflow implementation and adaptation of BIDS-App standards.
+
+# Alcoholism Analysis Done Right
+
+Morgan Hough
+
+This project seeks to promote the use of DCM for ERP-based group studies classification using a publicly available dataset - the UCI Machine Learning Repository EEG dataset (https://archive.ics.uci.edu/ml/datasets/eeg+database). It contains 122 subjects of 64 channel EEG data in a delayed matched to sample task from Henri Beglieter's Neurodynamics Lab. Since the data has already been epoched, we will focus on the comparison the standard comparison of alternative DCM models and the use of DCM parameter estimates as inputs to machine learning for group classification. Since no MRI is available for the subjects, we will use a standard space BEM head model (default in SPM). The resulting DCM modeling will be used in the near future for a Paris Saclay Center for Data Science ramp comparison with non-DCM-based classification methods.
