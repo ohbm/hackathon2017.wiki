@@ -43,12 +43,12 @@ The current Dropbox Paper (aka Hackpad) file containing a project description, p
 
 Join our slack channel [#clowder](https://brainhack.slack.com/messages/clowder) to get involved!
 
-# DueCredit [https://github.com/duecredit/duecredit](https://github.com/duecredit/duecredit)
+# [DueCredit](https://github.com/duecredit/duecredit)
 Matteo Visconti di Oleggio Castello & Yaroslav O. Halchenko
 
 The goal of DueCredit is to provide a framework to automatically collect references for software and methods used in analyses pipelines, with minimal requirements for the user. DueCredit is already being introduced in Python packages (e.g., PyMVPA, Nipype). We have a series of easily actionable projects within DueCredit that can be completed during the hackathon (see [https://github.com/duecredit/duecredit/issues?q=is%3Aopen+is%3Aissue+label%3Agood-for-hackathon](here)), requiring a range of programming experience levels (from novice to advance pythonistas), and making it a great project to work on during a hackathon.
 
-# [http://cogfusion.org](CogFusion) and [https://github.com/mvdoc/gfusion](gFusion)
+# [CogFusion](http://cogfusion.org) and [gFusion](https://github.com/mvdoc/gfusion)
 Dan Kessler, Matteo Visconti di Oleggio Castello, Sue Kulason, Ami Tsuchida, Luka Ruzic, Robert Welsh, & Jasper van den Bosch
 
 CogFusion aims at creating a recommendation system for NeuroVault using Cognitive Atlas labels. The core algorithm was first applied to discover new similarities between drug and diseases. We started implementing it ([https://github.com/mvdoc/gfusion](https://github.com/mvdoc/gfusion)), but it still needs work as it requires a series of optimizers that are currently not implemented in Python packages. This could be a very good project for more advanced participants who are familiar with numerical computing and optimization, or want to learn more about it. 
