@@ -92,3 +92,10 @@ This project seeks to extend the current functionality of MRIQC, originally deve
 Morgan Hough
 
 This project seeks to promote the use of DCM for ERP-based group studies classification using a publicly available dataset - the UCI Machine Learning Repository EEG dataset (https://archive.ics.uci.edu/ml/datasets/eeg+database). It contains 122 subjects of 64 channel EEG data in a delayed matched to sample task from Henri Beglieter's Neurodynamics Lab. Since the data has already been epoched, we will focus on the comparison the standard comparison of alternative DCM models and the use of DCM parameter estimates as inputs to machine learning for group classification. Since no MRI is available for the subjects, we will use a standard space BEM head model (default in SPM). The resulting DCM modeling will be used in the near future for a Paris Saclay Center for Data Science ramp comparison with non-DCM-based classification methods.
+
+# TBN Python module to assist with "reactive" output
+
+Yaroslav O. Halchenko and everyone else welcome to join
+
+It is quite often desired to provide standard output from a script in a consistent (e.g. tabular) layout whenever not all entries are known ahead of time and some entries might either have values changing or affecting previous lines.  E.g. it could be that underlying process either async providing values back for display later in time or just that values for already presented entries pulled again from time to time (e.g. status of a job).  Or a simple use-case -- values for later output lines should adjust presentation of previous lines (e.g. a column should be expanded in the tabular view).  The idea is to use basic ANSI lines navigation/editing commands to adjust previously presented output.  It should be similar in vein to how e.g. "docker pull", or multiple tqdm progress bar are managed on the screen (e.g. try doing `datalad install -g -J4 ///labs/haxby/raiders/` to see example.  This module could then be used as a helper for various Python projects demanding "reactive" standard output.
+It might as well be that such module already exists, so if you know some -- please share pointers.
