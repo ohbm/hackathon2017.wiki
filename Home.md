@@ -100,9 +100,14 @@ Yaroslav O. Halchenko and everyone else welcome to join
 It is quite often desired to provide standard output from a script in a consistent (e.g. tabular) layout whenever not all entries are known ahead of time and some entries might either have values changing or affecting previous lines.  E.g. it could be that underlying process either async providing values back for display later in time or just that values for already presented entries pulled again from time to time (e.g. status of a job).  Or a simple use-case -- values for later output lines should adjust presentation of previous lines (e.g. a column should be expanded in the tabular view).  The idea is to use basic ANSI lines navigation/editing commands to adjust previously presented output.  It should be similar in vein to how e.g. "docker pull", or multiple tqdm progress bar are managed on the screen (e.g. try doing `datalad install -g -J4 ///labs/haxby/raiders/` to see example.  This module could then be used as a helper for various Python projects demanding "reactive" standard output.
 It might as well be that such module already exists, so if you know some -- please share pointers.
 
-# NITRC-CE nmonitor tool expanded to monitor NiPype workflows
+# NITRC-CE monitor tool expanded to monitor NiPype workflows
 
 Matt Travers
 
 The NITRC Computational Environment (http://www.nitrc.org/ce) is rolling out a new feature in its next release that allows users to monitor long running processing remotely. Users can get the status, start, stop, and open output logs of workflows registered to the monitoring system. The project for the hackathon is to expand this feature to include monitoring the running states of NiPype workflows.
 
+# Simple Re-executable Publication - Part 2
+
+David Kennedy, Satra Ghosh, Yaroslav O. Halchenko, JB Poline, and everyone else who wants!
+
+Following up on a 'successful' Simple Re-executable Publication project from the 2016 OHBM Brainhack, we continue upon our quest to 'make publications great again'. Given the idea that future publications should include the following supplementary information: 1) the raw data; 2) the analysis workflow; 3) the operating system description; and 4) a complete set of results; we seek to improve our example. We expect to: expand the query and data representation (multiple data sources, NIDM-E markup); execute a more complex workflow that includes a between group statistical test (so that test-statistics can be an outcome for evaluation); utilize a workflow that  runs two (or more) different tools that are nominally supposed to generate the same outcome metric, etc. All of this will be undertaken with an eye to simplifying the approach of how to do this for the typical neuroimaigng researcher end-user.
