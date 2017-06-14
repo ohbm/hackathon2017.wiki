@@ -106,7 +106,7 @@ Matt Travers
 
 The NITRC Computational Environment (http://www.nitrc.org/ce) is rolling out a new feature in its next release that allows users to monitor long running processing remotely. Users can get the status, start, stop, and open output logs of workflows registered to the monitoring system. The project for the hackathon is to expand this feature to include monitoring the running states of NiPype workflows.
 
-# Simple Re-executable Publication - Part 2
+# [Simple Re-executable Publication - Part 2](https://github.com/ReproNim/simple_workflow)
 
 David Kennedy, Satra Ghosh, Yaroslav O. Halchenko, JB Poline, and everyone else who wants!
 
