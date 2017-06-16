@@ -10,6 +10,8 @@ https://hackpad.com/Hacking-101-machine-learning-tutorial-DO7s0E1jIUD
 
 Join the channel #mltutorial on the brainhack slack to follow or join the discussion on this project. 
 
+# neuropredict: Automatic estimation of predictive power of neuroimaging features
+[neuropredict](https://github.com/raamana/neuropredict) is a new open source software being developed to automatically assess the predictive power of commonly used neuroimaging features (such as resting-state connectivity, fractional anisotropy, subcortical volumes and cortical thickness features). The goal is to automatically read the relevant features from the processed output of popular tools, including but not limited to, OPPNI, FSL, DTIstudio, Freesurfer, MRtrix and various BIDS apps and present a comprehensive predictive analysis report (see [here](https://github.com/raamana/neuropredict/blob/master/docs/composite_flyer.001.png)) on a given dataset, in a plug and play fashion. It is mainly aimed at users interested in identifying discriminative features and brain regions in their dataset, evaluating their predictive accuracy and performing statistical model comparison. The target user has datasets and hypotheses but lacks the necessary machine learning, programming and the technical skills needed to produce such a report.
 
 # Bidirectional jupyter widgets for neuroimaging and statistical visualisation
 
