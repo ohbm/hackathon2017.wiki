@@ -129,3 +129,9 @@ A draft extension of the BIDS standard proposes a standardized representation of
 Dan Lurie and anyone else who wants to help!
 
 [BDPDB](https://github.com/danlurie/bdpdb) is a browser-based application for managing, browsing, and searching demographic information and neuroimaging data from patients with brain injury. I (Dan) want to add functionality to BDPDB to make use of the BIDS file structure and JSON sidecar files. The goal is to get to a point where instead of adding scans one by one, users can just tell the app where their BIDS raw data and derivatives directories are, and the app will automatically find any scans (and scan metadata) associated with a subject label.
+
+# BIDS Derivatives for network neuroscience
+
+Dan Lurie and anyone else who is interested!
+
+I'd like to work with others who do network analysis and graph theory to discuss ideas for including things like  extracted time series, correlation matrices, community partitions, nodal properties, etc. in the BIDS Derivatives spec. 
