@@ -123,3 +123,9 @@ Following up on a 'successful' Simple Re-executable Publication project from the
 Tal Yarkoni, Alejandro de la Vega, Chris Gorgolewski, Satra Ghosh...
 
 A draft extension of the BIDS standard proposes a standardized representation of event transformations (e.g., scaling event amplitudes, dummy-coding continuous predictors into discrete ones, etc.). The [pybids](https://github.com/INCF/pybids) library contains various tools for manipulating BIDS projects. In this project, we'll continue ongoing work to implement the draft transformations spec in pybids so as to enable fully automated application of complex transformations encoded in a compact JSON spec. This will allow researchers to create much more sophisticated design matrices by manipulating behavioral data and/or event files without having to write any new code.
+
+# BIDS-ify BDPDB
+
+Dan Lurie and anyone else who wants to help!
+
+[BDPDB](https://github.com/danlurie/bdpdb) is a browser-based application for managing, browsing, and searching demographic information and neuroimaging data from patients with brain injury. I (Dan) want to add functionality to BDPDB to make use of the BIDS file structure and JSON sidecar files. The goal is to get to a point where instead of adding scans one by one, users can just tell the app where their BIDS raw data and derivatives directories are, and the app will automatically find any scans (and scan metadata) associated with a subject label.
