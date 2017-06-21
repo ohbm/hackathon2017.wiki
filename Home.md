@@ -89,7 +89,7 @@ Kevin Sitek
 The overall goal of this project is to improve structural, functional, and diffusion tractography definitions of subcortical auditory pathway structures and connections. To do this, we aim to develop an atlas of these structures based on high resolution, high quality anatomical MRI and test it on publicly available data sets.
 
 # DWIQC
-Jason Kai
+Jason Kai, Ali Khan
 
 This project seeks to extend the current functionality of MRIQC, originally developed by the Poldrack Lab, which provides image quality metrics (IQMs) for structural T1-weighted and functional MR images. DWIQC aims to evaluate diffusion weighted images and report on analogous IQMs for these images. This project will be implemented following that of MRIQC - a Nipype workflow implementation and adaptation of BIDS-App standards.
 
