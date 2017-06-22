@@ -4,7 +4,7 @@ Welcome to the wiki of the OHBM hackathon 2017! Please post a short description 
 
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here and browsing. Make sure to add your own when you update this wiki page.
 
-* [AFNI interfaces in Nipype] (#afni-interfaces-in-nipype)
+* [AFNI interfaces in Nipype](#afni-interfaces-in-nipype)
 * [Alcoholism Analysis Done Right](#alcoholism-analysis-done-right)
 * [Atlas of the subcortical auditory system](#atlas-of-the-subcortical-auditory-system)
 * [Bidirectional jupyter widgets for neuroimaging and statistical visualisation](#bidirectional-jupyter-widgets-for-neuroimaging-and-statistical-visualisation)
@@ -15,17 +15,22 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [DWIQC](#dwiqc)
 * [DueCredit](#duecredit)
 * [Expanding Mindcontrol - collaborative web based viewer for QC and editing FreeSurfer recons](#expanding-mindcontrol-collaborative-web-based-viewer-for-qc-and-editing-freesurfer-recons)
+* [Extension to PyNets pipeline: automated joint dMRI-rsfMRI network analysis](#extension-to-pynets-pipeline-automated-joint-dmri-rsfmri-network-analysis)
 * [heudiconv "upgrades"](#heudiconv-upgrades)
 * [Implementation of BIDS-model transformations in pybids](#implementation-of-bids-model-transformations-in-pybids)
 * [Machine learning tutorial](#machine-learning-tutorial)
+* [ME-QC: Quality Control for Multi-Echo ICA Processed Data](#me-qc-quality-control-for-multi-echo-ica-processed-data)
+* [Mozilla Working Open Workshop at OHBM2017](#mozilla-working-open-workshop-at-ohbm2017)
 * [Multi-objective Approach for ROI study of Schizophrenia using fMRI data.](#multi-objective-approach-for-roi-study-of-schizophrenia-using-fmri-data)
 * [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
 * [neuropredict](#neuropredict)
+* [Neuroscout: a cloud-based platform for flexible re-analysis of naturalistic fMRI datasets](#neuroscout-a-cloud-based-platform-for-flexible-re-analysis-of-naturalistic-fmri-datasets)
+* [Nipype regression testing with neurodocker, Testkraut revival](#nipype-regression-testing-with-neurodocker-testkraut-revival)
 * [NITRC-CE monitor tool expanded to monitor NiPype workflows](#nitric-ce-monitor-tool-expanded-to-monitor-nipype-workflows)
 * [pySTATIS: Multivariate analysis of individual differences](#pystatis-multivariate-analysis-of-individual-differences)
 * [Simple Re-executable Publication - Part 2](#simple-re-executable-publication-part-2)
 * [TBN Python module to assist with "reactive" output](#tbn-python-module-to-assist-with-reactive-output)
-* [](#)
+* [MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem](#mne-dcm-dynamic-causal-modelling-for-mne-and-the-nipy-ecosystem)
 * [](#)
 
 
@@ -186,7 +191,7 @@ Dorota Jarecka, Satra Ghosh, ...
 Creating the framework for regression tests of nipype pipelines. The nipype pipelines will be run within docker containers created using [Neurodocker](https://github.com/kaczmarj/neurodocker). [DataLad](http://datalad.org/) will be used to archive expected output from the regression tests. Reviewing [Testkraut project](https://testkraut.readthedocs.io/en/latest/), the framework that can help to facilitate statistical analysis of test results.
 
 
-# MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem
+## MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem
 
 John Griffiths et Friends
 
@@ -199,19 +204,19 @@ There should be many interesting questions that come up along the way, to do wit
 
 Slacking on #mne-dcm
 
-# Extension to PyNets pipeline (https://github.com/dpisner453/PyNets): automated joint dMRI-rsfMRI network analysis
+## Extension to [PyNets pipeline](https://github.com/dpisner453/PyNets): automated joint dMRI-rsfMRI network analysis
 
 Derek P. and whomever...
 
 Create a PyNets plugin that maps rsfMRI RSN nodes into dMRI space, runs network tractography, creates structural adj. matrix, and yields cross-correlative structural-functional graph metrics
 
-# ME-QC: Quality Control for Multi-Echo ICA Processed Data
+## ME-QC: Quality Control for Multi-Echo ICA Processed Data
 
 Elizabeth DuPre and you!
 
 Building off the [MRI-QC](https://github.com/poldracklab/mriqc) framework, create quality control metrics for multi-echo ICA (ME-ICA) preprocessed data. Join us on slack at #meqc
 
-# Neuroscout: a cloud-based platform for flexible re-analysis of naturalistic fMRI datasets
+## Neuroscout: a cloud-based platform for flexible re-analysis of naturalistic fMRI datasets
 Alejandro de la Vega, Tal Yarkoni + more!
 
 Although there are many openly available datasets, they are infrequently reused and only a small subset of all possible research hypotheses are ever tested. Turns out fMRI is hard! Neuroscout aims to provide a rapid and flexible platform for fMRI analysis, allowing researchers to go from hypothesis to shareable results in a matter of hours, not months. 
@@ -222,14 +227,14 @@ Specific goals which are in progress:
 * Command line interface to download data and software requirements and execute the workflows in the cloud or on local machines (thanks to DataLad and NeuroDebian!)
 * Web front-end for Neuroscout. 
 
-# Mozilla [Working Open Workshop](https://whitakerlab.github.io/WOW-OHBM2017/) at OHBM2017
+## Mozilla [Working Open Workshop](https://whitakerlab.github.io/WOW-OHBM2017/) at OHBM2017
 
 * **Facilitator**: [Kirstie Whitaker](https://github.com/kirstiejane), twitter: [@kirstie_j](https://twitter.com/kirstie_j)
 * **Resource home page**: https://whitakerlab.github.io/WOW-OHBM2017
 * **Description**:  I'm finishing my 10 month fellowship as a Mozilla Fellow for Science and I'd love to share the amazong resources that I've benefitted from: Mozilla's Working Open Workshop. I'd love to have you join in! 😄 🎈 🍰
   Everyone at the hackathon is already an open leader and I hope that I can help you level up your projects by sharing the experiences that Mozilla have supporting open leaders. You can find all the resources linked from the WOW-OHBM2017 [home page](https://whitakerlab.github.io/WOW-OHBM2017/).
 
-# [pySTATIS]: Multivariate analysis of individual differences in connectivity
+## [pySTATIS]: Multivariate analysis of individual differences in connectivity
 
 Marcel Falkiewicz
 
