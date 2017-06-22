@@ -176,6 +176,6 @@ Create a PyNets plugin that maps rsfMRI RSN nodes into dMRI space, runs network 
 
 # ME-QC: Quality Control for Multi-Echo ICA Processed Data
 
-Elizabeth DuPre
+Elizabeth DuPre and you!
 
-Building off the [MRI-QC](https://github.com/poldracklab/mriqc) framework, create quality control metrics for multi-echo ICA (ME-ICA) preprocessed data. 
+Building off the [MRI-QC](https://github.com/poldracklab/mriqc) framework, create quality control metrics for multi-echo ICA (ME-ICA) preprocessed data. Join us on slack at #meqc
