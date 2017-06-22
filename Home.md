@@ -181,3 +181,10 @@ Create a PyNets plugin that maps rsfMRI RSN nodes into dMRI space, runs network 
 Elizabeth DuPre and you!
 
 Building off the [MRI-QC](https://github.com/poldracklab/mriqc) framework, create quality control metrics for multi-echo ICA (ME-ICA) preprocessed data. Join us on slack at #meqc
+
+# Neuroscout: a cloud-based platform for flexible re-analysis of naturalistic fMRI datasets
+Alejandro de la Vega, Tal Yarkoni + more!
+
+Although there are many openly available datasets, they are infrequently reused and only a small subset of all possible research hypotheses are ever tested. Turns out fMRI is hard! Neuroscout aims to provide a rapid and flexible platform for fMRI analysis, allowing researchers to go from hypothesis to shareable results in a matter of hours, not months. 
+
+
