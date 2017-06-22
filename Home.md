@@ -155,7 +155,7 @@ Dorota Jarecka, Satra Ghosh, ...
 Creating the framework for regression tests of nipype pipelines. The nipype pipelines will be run within docker containers created using [Neurodocker](https://github.com/kaczmarj/neurodocker). [DataLad](http://datalad.org/) will be used to archive expected output from the regression tests. Reviewing [Testkraut project](https://testkraut.readthedocs.io/en/latest/), the framework that can help to facilitate statistical analysis of test results.
 
 
-# DCM-MNE: Dynamic Causal Modelling for MNE and the nipy ecosystem
+# MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem
 
 John Griffiths et Friends
 
