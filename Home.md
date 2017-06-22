@@ -13,7 +13,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
 * [neuropredict](#neuropredict)
 * [AFNI interfaces in Nipype] (#)
-* [](#)
+* [pySTATIS: Multivariate analysis of individual differences](#pySTATIS)
 * [](#)
 * [](#)
 ## Machine learning tutorial
@@ -215,3 +215,13 @@ Specific goals which are in progress:
 * **Resource home page**: https://whitakerlab.github.io/WOW-OHBM2017
 * **Description**:  I'm finishing my 10 month fellowship as a Mozilla Fellow for Science and I'd love to share the amazong resources that I've benefitted from: Mozilla's Working Open Workshop. I'd love to have you join in! 😄 🎈 🍰
   Everyone at the hackathon is already an open leader and I hope that I can help you level up your projects by sharing the experiences that Mozilla have supporting open leaders. You can find all the resources linked from the WOW-OHBM2017 [home page](https://whitakerlab.github.io/WOW-OHBM2017/).
+
+# [pySTATIS]: Multivariate analysis of individual differences in connectivity
+
+Marcel Falkiewicz
+
+* **Project homepage**: https://github.com/mfalkiewicz/pySTATIS
+* **Description**: Data-driven, individual-level decompositions of connectomes 
+lead to different solutions for each subject. The goal is to implement 
+methodology that makes these individual-level maps comparable.
+* **TODO**: Documentation, tutorials, testing/validation
