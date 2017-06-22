@@ -22,7 +22,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [ME-QC: Quality Control for Multi-Echo ICA Processed Data](#me-qc-quality-control-for-multi-echo-ica-processed-data)
 * [Mozilla Working Open Workshop at OHBM2017](#mozilla-working-open-workshop-at-ohbm2017)
 * [Multi-objective Approach for ROI study of Schizophrenia using fMRI data.](#multi-objective-approach-for-roi-study-of-schizophrenia-using-fmri-data)
-* [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
+* [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](#multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
 * [neuropredict](#neuropredict)
 * [Neuroscout: a cloud-based platform for flexible re-analysis of naturalistic fMRI datasets](#neuroscout-a-cloud-based-platform-for-flexible-re-analysis-of-naturalistic-fmri-datasets)
 * [Nipype regression testing with neurodocker, Testkraut revival](#nipype-regression-testing-with-neurodocker-testkraut-revival)
@@ -31,8 +31,6 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [Simple Re-executable Publication - Part 2](#simple-re-executable-publication-part-2)
 * [TBN Python module to assist with "reactive" output](#tbn-python-module-to-assist-with-reactive-output)
 * [MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem](#mne-dcm-dynamic-causal-modelling-for-mne-and-the-nipy-ecosystem)
-* [](#)
-
 
 ## Machine learning tutorial
 
