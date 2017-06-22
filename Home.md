@@ -4,18 +4,31 @@ Welcome to the wiki of the OHBM hackathon 2017! Please post a short description 
 
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here and browsing. Make sure to add your own when you update this wiki page.
 
+* [AFNI interfaces in Nipype] (#afni-interfaces-in-nipype)
+* [Alcoholism Analysis Done Right](#alcoholism-analysis-done-right)
+* [Atlas of the subcortical auditory system](#atlas-of-the-subcortical-auditory-system)
 * [Bidirectional jupyter widgets for neuroimaging and statistical visualisation](#bidirectional-jupyter-widgets-for-neuroimaging-and-statistical-visualisation)
+* [BIDS Derivatives for network neuroscience](#bids-derivatives-for-network-neuroscience)
+* [BIDS-ify BDPDB](#bids-ify-bdpdb)
 * [Clowder](#clowder)
 * [CogFusion and gFusion](#cogfusion-and-gfusion)
+* [DWIQC](#dwiqc)
 * [DueCredit](#duecredit)
+* [Expanding Mindcontrol - collaborative web based viewer for QC and editing FreeSurfer recons](#expanding-mindcontrol-collaborative-web-based-viewer-for-qc-and-editing-freesurfer-recons)
 * [heudiconv "upgrades"](#heudiconv-upgrades)
+* [Implementation of BIDS-model transformations in pybids](#implementation-of-bids-model-transformations-in-pybids)
 * [Machine learning tutorial](#machine-learning-tutorial)
+* [Multi-objective Approach for ROI study of Schizophrenia using fMRI data.](#multi-objective-approach-for-roi-study-of-schizophrenia-using-fmri-data)
 * [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
 * [neuropredict](#neuropredict)
-* [AFNI interfaces in Nipype] (#)
-* [pySTATIS: Multivariate analysis of individual differences](#pySTATIS)
+* [NITRC-CE monitor tool expanded to monitor NiPype workflows](#nitric-ce-monitor-tool-expanded-to-monitor-nipype-workflows)
+* [pySTATIS: Multivariate analysis of individual differences](#pystatis-multivariate-analysis-of-individual-differences)
+* [Simple Re-executable Publication - Part 2](#simple-re-executable-publication-part-2)
+* [TBN Python module to assist with "reactive" output](#tbn-python-module-to-assist-with-reactive-output)
 * [](#)
 * [](#)
+
+
 ## Machine learning tutorial
 
 This project aims at creating an introduction to a real-life machine learning problem in neuroimaging, using nilearn. The current tutorial is here:
@@ -80,14 +93,14 @@ Yaroslav O. Halchenko & Matteo Visconti di Oleggio Castello
 
 We've been recently working on [heudiconv](https://github.com/nipy/heudiconv) to adapt it for our needs at the Dartmouth Brain Imaging Center. Heudiconv converts DICOMs into NIFTIs using configurable heuristics, and we adopted it to automatically convert the DICOMs from our scanner into BIDS format, in order to facilitate the use of BIDS apps and later sharing of datasets both within and outside our department. The main goal of this project would be to exploit the presence of the main developers at the hackathon (Satra Ghosh, Michael Hanke, Yarik, et al.) to introduce clean changes to the master branch that can be used by other sites, for example the monitoring tool we created to automatically convert DICOMs, or the numerous customizations (...breaking the API...) we added (see https://github.com/dartmouth-pbs/heudiconv/tree/enh-dbic2)
 
-# AFNI interfaces in Nipype
+## AFNI interfaces in Nipype
 Matteo Visconti di Oleggio Castello
 
 In our lab we mostly use AFNI, but  not all interfaces are implemented in Nipype, in particular 3dDeconvolve and 3dREMLfit. The specific goal of this project would be to implement them into Nipype with testing coverage. This would be a small but useful project for the neuroscience community.
 
 
 
-# Multi-objective Approach for ROI study of Schizophrenia using fMRI data.
+## Multi-objective Approach for ROI study of Schizophrenia using fMRI data.
 
 Region(s) of Interest (ROI) - based analysis to inspect functional changes in predefined region(s) in schizophrenic brain. Schizophrenia affects different regions of the brain which subsequently causes hallucination and delusion. Localization of affected regions in schizophrenia may help us understand the condition and effect of disorder better and may also assist in deciding the line of treatment. This project will throw some light on the region-wise analysis and their individual working condition in the brain having schizophrenia.
 
@@ -99,62 +112,62 @@ Objective of the Project:
 We will be using some pre-defined atlases on FBIRN Phase II Data repository. With due acknowledgment, I have attached the PreProcessed(Direct Normalisation upto smoothing) Auditory Oddball task dataset for 4 runs of 1.5T fMRI dataset of 34 schizophrenic and 34 healthy subjects. Also attached the Contrast Maps for each run of the data after applying GLM approach.
 Repository with data and atlas can be found here: https://github.com/IndraChatterjee/fMRI-ROI-analysis-of-Schizophrenia 
 
-# Atlas of the subcortical auditory system
+## Atlas of the subcortical auditory system
 Kevin Sitek
 
 The overall goal of this project is to improve structural, functional, and diffusion tractography definitions of subcortical auditory pathway structures and connections. To do this, we aim to develop an atlas of these structures based on high resolution, high quality anatomical MRI and test it on publicly available data sets.
 
 The first couple steps will be making substructure definitions on high resolution images and tractography on high res DWI. If you are interested in brainstem anatomy, the auditory system, tractography, or like/have access to high res imaging (especially post mortem!), let's work together!
 
-# DWIQC
+## DWIQC
 Jason Kai, Ali Khan
 
 This project seeks to extend the current functionality of MRIQC, originally developed by the Poldrack Lab, which provides image quality metrics (IQMs) for structural T1-weighted and functional MR images. DWIQC aims to evaluate diffusion weighted images and report on analogous IQMs for these images. This project will be implemented following that of MRIQC - a Nipype workflow implementation and adaptation of BIDS-App standards. Join us on slack at #dwiqc
 
-# Alcoholism Analysis Done Right
+## Alcoholism Analysis Done Right
 
 Morgan Hough
 
 This project seeks to promote the use of DCM for ERP-based group studies classification using a publicly available dataset - the UCI Machine Learning Repository EEG dataset (https://archive.ics.uci.edu/ml/datasets/eeg+database). It contains 122 subjects of 64 channel EEG data in a delayed matched to sample task from Henri Beglieter's Neurodynamics Lab. Since the data has already been epoched, we will focus on the comparison the standard comparison of alternative DCM models and the use of DCM parameter estimates as inputs to machine learning for group classification. Since no MRI is available for the subjects, we will use a standard space BEM head model (default in SPM). The resulting DCM modeling will be used in the near future for a Paris Saclay Center for Data Science ramp comparison with non-DCM-based classification methods.
 
-# TBN Python module to assist with "reactive" output
+## TBN Python module to assist with "reactive" output
 
 Yaroslav O. Halchenko and everyone else welcome to join
 
 It is quite often desired to provide standard output from a script in a consistent (e.g. tabular) layout whenever not all entries are known ahead of time and some entries might either have values changing or affecting previous lines.  E.g. it could be that underlying process either async providing values back for display later in time or just that values for already presented entries pulled again from time to time (e.g. status of a job).  Or a simple use-case -- values for later output lines should adjust presentation of previous lines (e.g. a column should be expanded in the tabular view).  The idea is to use basic ANSI lines navigation/editing commands to adjust previously presented output.  It should be similar in vein to how e.g. "docker pull", or multiple tqdm progress bar are managed on the screen (e.g. try doing `datalad install -g -J4 ///labs/haxby/raiders/` to see example.  This module could then be used as a helper for various Python projects demanding "reactive" standard output.
 It might as well be that such module already exists, so if you know some -- please share pointers.
 
-# NITRC-CE monitor tool expanded to monitor NiPype workflows
+## NITRC-CE monitor tool expanded to monitor NiPype workflows
 
 Matt Travers
 
 The NITRC Computational Environment (http://www.nitrc.org/ce) is rolling out a new feature in its next release that allows users to monitor long running processing remotely. Users can get the status, start, stop, and open output logs of workflows registered to the monitoring system. The project for the hackathon is to expand this feature to include monitoring the running states of NiPype workflows.
 
-# [Simple Re-executable Publication - Part 2](https://github.com/ReproNim/simple_workflow)
+## [Simple Re-executable Publication - Part 2](https://github.com/ReproNim/simple_workflow)
 
 David Kennedy, Satra Ghosh, Yaroslav O. Halchenko, JB Poline, and everyone else who wants!
 
 Following up on a 'successful' Simple Re-executable Publication project from the 2016 OHBM Brainhack, we continue upon our quest to 'make publications great again'. Given the idea that future publications should include the following supplementary information: 1) the raw data; 2) the analysis workflow; 3) the operating system description; and 4) a complete set of results; we seek to improve our example. We expect to: expand the query and data representation (multiple data sources, NIDM-E markup); execute a more complex workflow that includes a between group statistical test (so that test-statistics can be an outcome for evaluation); utilize a workflow that  runs two (or more) different tools that are nominally supposed to generate the same outcome metric, etc. All of this will be undertaken with an eye to simplifying the approach of how to do this for the typical neuroimaigng researcher end-user.
 
-# Implementation of BIDS-model transformations in pybids
+## Implementation of BIDS-model transformations in pybids
 
 Tal Yarkoni, Alejandro de la Vega, Chris Gorgolewski, Satra Ghosh...
 
 A draft extension of the BIDS standard proposes a standardized representation of event transformations (e.g., scaling event amplitudes, dummy-coding continuous predictors into discrete ones, etc.). The [pybids](https://github.com/INCF/pybids) library contains various tools for manipulating BIDS projects. In this project, we'll continue ongoing work to implement the draft transformations spec in pybids so as to enable fully automated application of complex transformations encoded in a compact JSON spec. This will allow researchers to create much more sophisticated design matrices by manipulating behavioral data and/or event files without having to write any new code.
 
-# BIDS-ify BDPDB
+## BIDS-ify BDPDB
 
 Dan Lurie and anyone else who wants to help!
 
 [BDPDB](https://github.com/danlurie/bdpdb) is a browser-based application for managing, browsing, and searching demographic information and neuroimaging data from patients with brain injury. I (Dan) want to add functionality to BDPDB to make use of the BIDS file structure and JSON sidecar files. The goal is to get to a point where instead of adding scans one by one, users can just tell the app where their BIDS raw data and derivatives directories are, and the app will automatically find any scans (and scan metadata) associated with a subject label.
 
-# BIDS Derivatives for network neuroscience
+## BIDS Derivatives for network neuroscience
 
 Dan Lurie and anyone else who is interested!
 
 I'd like to work with others who do network analysis and graph theory to discuss ideas for including things like  extracted time series, correlation matrices, community partitions, nodal properties, etc. in the BIDS Derivatives spec. 
 
-# Expanding [Mindcontrol](https://github.com/akeshavan/mindcontrol)- collaborative web based viewer for QC and editing FreeSurfer recons
+## Expanding [Mindcontrol](https://github.com/akeshavan/mindcontrol)- collaborative web based viewer for QC and editing FreeSurfer recons
 
 Anisha Keshavan, Lee Tirrell, and you?
 
@@ -166,7 +179,7 @@ During this brainhack, we aim to extend Mindcontrol in the following ways:
 - Create workflows to re-run various FreeSurfer processing steps after manual inteventions have been made in Mindcontrol
 - Extend [documentation](https://github.com/akeshavan/mindcontrol_docs) to make it easier for other users to set up Mindcontrol for their own data
 
-# Nipype regression testing with neurodocker, Testkraut revival
+## Nipype regression testing with neurodocker, Testkraut revival
 
 Dorota Jarecka, Satra Ghosh, ...
 
