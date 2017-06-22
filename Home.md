@@ -88,6 +88,8 @@ Kevin Sitek
 
 The overall goal of this project is to improve structural, functional, and diffusion tractography definitions of subcortical auditory pathway structures and connections. To do this, we aim to develop an atlas of these structures based on high resolution, high quality anatomical MRI and test it on publicly available data sets.
 
+The first couple steps will be making substructure definitions on high resolution images and tractography on high res DWI. If you are interested in brainstem anatomy, the auditory system, tractography, or like/have access to high res imaging (especially post mortem!), let's work together!
+
 # DWIQC
 Jason Kai, Ali Khan
 
