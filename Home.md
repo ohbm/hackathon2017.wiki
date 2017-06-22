@@ -168,3 +168,8 @@ There should be many interesting questions that come up along the way, to do wit
 
 Slacking on #mne-dcm
 
+# Extension to PyNets pipeline (https://github.com/dpisner453/PyNets): automated joint dMRI-rsfMRI network analysis
+
+Derek P. and whomever...
+
+Create a PyNets plugin that maps rsfMRI RSN nodes into dMRI space, runs network tractography, creates structural adj. matrix, and yields cross-correlative structural-functional graph metrics
