@@ -1,6 +1,22 @@
 Welcome to the wiki of the OHBM hackathon 2017! Please post a short description of your projects below. 
 
-# Machine learning tutorial
+### Table of contents
+
+The projects are ordered based on when participants added them. Here's an alphabetical list if you're here and browsing. Make sure to add your own when you update this wiki page.
+
+* [Bidirectional jupyter widgets for neuroimaging and statistical visualisation](#bidirectional-jupyter-widgets-for-neuroimaging-and-statistical-visualisation)
+* [Clowder](#clowder)
+* [CogFusion and gFusion](#cogfusion-and-gfusion)
+* [DueCredit](#duecredit)
+* [heudiconv "upgrades"](#heudiconv-upgrades)
+* [Machine learning tutorial](#machine-learning-tutorial)
+* [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
+* [neuropredict](#neuropredict)
+AFNI interfaces in Nipype
+* [](#)
+* [](#)
+* [](#)
+## Machine learning tutorial
 
 This project aims at creating an introduction to a real-life machine learning problem in neuroimaging, using nilearn. The current tutorial is here:
 https://github.com/KamalakerDadi/Tutorial/tree/master/BrainHack/Paris_2017
@@ -10,14 +26,14 @@ https://hackpad.com/Hacking-101-machine-learning-tutorial-DO7s0E1jIUD
 
 Join the channel #mltutorial on the brainhack slack to follow or join the discussion on this project. 
 
-# [neuropredict](https://github.com/raamana/neuropredict): Automatic estimation of predictive power of neuroimaging features
+## [neuropredict](https://github.com/raamana/neuropredict): Automatic estimation of predictive power of neuroimaging features
 [neuropredict](https://github.com/raamana/neuropredict) is a new open source software being developed to automatically assess the predictive power of commonly used neuroimaging features (such as resting-state connectivity, fractional anisotropy, subcortical volumes and cortical thickness features). The goal is to automatically read the relevant features from the processed output of popular tools, including but not limited to, OPPNI, FSL, DTIstudio, Freesurfer, MRtrix and various BIDS apps and present a comprehensive predictive analysis report (see [here](https://github.com/raamana/neuropredict/blob/master/docs/composite_flyer.001.png)) on a given dataset, in a plug and play fashion. The focus of neuropredict is to standardize and automate the predictive analysis to let the user to focus on building new and interesting features, and compare them. Hence we aim to support a wide variety of input formats for features (arbitrary user input by via CSVs and other popular ML formats). It is mainly aimed at users interested in identifying discriminative features, predictive brain regions, evaluating their predictive accuracy and performing statistical model comparison (each of which are non-trivial). The target user has datasets and hypotheses but lacks the necessary machine learning, programming and the technical skills needed to produce such a report. However, it is also beneficial to advanced users also whose focus is not on predictive modeling, but would like to complete their analysis by adding a predictive component to their standard analysis.
 
 **Note**: There is no redundancy in the functionality and large audience of neuropredict with other similar packages, such as nilearn, pymvpa, PRoNTo and PyML etc. It serves a very different purpose and a different audience compared to the older software, which are albeit powerful and general, almost all of them require programming as well as domain expertise to learn and utilize them. The user may indeed use them to produce useful features, whose predictive power could be assessed effortlessly with [neuropredict](https://github.com/raamana/neuropredict).
 
 Join the [neuropredict BrainHack channel](https://brainhack.slack.com/messages/C4CT1UE1Y) to follow and contribute to the development.
 
-# Bidirectional jupyter widgets for neuroimaging and statistical visualisation
+## Bidirectional jupyter widgets for neuroimaging and statistical visualisation
 
 Katja Heuer & Roberto Toro
 
@@ -26,7 +42,7 @@ This project aims at creating bidirectional jupyter widgets for neuroimaging, br
 
 Join our channel #jydgets on the brainhack slack channel :)
 
-# Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)
+## Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)
 Jenny Rieck & Derek Beaton
 
 MARINeR is an R-package designed for multivariate analyses with resampling inference testing for neuroimaging data (fMRI; fMRI + behavior; fMRI + structure). All multivariate techniques are based on the singular value decomposition, including PCA, MDS, PLS, and MFA. Resampling strategies will include permutation, bootstrap, and split-half resampling.
@@ -35,7 +51,7 @@ Our current repository lives @ https://github.com/derekbeaton/BrainHack_TO_2017
 
 Join our slack channel #mariner for updates!
 
-# Clowder
+## Clowder
 ***moving neuroscience to the cloud like a herd of cats***
 (http://www.dictionary.com/browse/clowder[don't get it?])
 
@@ -49,17 +65,17 @@ The current Dropbox Paper (aka Hackpad) file containing a project description, p
 
 Join our slack channel [#clowder](https://brainhack.slack.com/messages/clowder) to get involved!
 
-# [DueCredit](https://github.com/duecredit/duecredit)
+## [DueCredit](https://github.com/duecredit/duecredit)
 Matteo Visconti di Oleggio Castello & Yaroslav O. Halchenko
 
 The goal of DueCredit is to provide a framework to automatically collect references for software and methods used in analyses pipelines, with minimal requirements for the user. DueCredit is already being introduced in Python packages (e.g., PyMVPA, Nipype). We have a series of easily actionable projects within DueCredit that can be completed during the hackathon (see [https://github.com/duecredit/duecredit/issues?q=is%3Aopen+is%3Aissue+label%3Agood-for-hackathon](here)), requiring a range of programming experience levels (from novice to advance pythonistas), and making it a great project to work on during a hackathon.
 
-# [CogFusion](http://cogfusion.org) and [gFusion](https://github.com/mvdoc/gfusion)
+## [CogFusion](http://cogfusion.org) and [gFusion](https://github.com/mvdoc/gfusion)
 Dan Kessler, Matteo Visconti di Oleggio Castello, Sue Kulason, Ami Tsuchida, Luka Ruzic, Robert Welsh, & Jasper van den Bosch
 
 CogFusion aims at creating a recommendation system for NeuroVault using Cognitive Atlas labels. The core algorithm was first applied to discover new similarities between drug and diseases. We started implementing it ([https://github.com/mvdoc/gfusion](https://github.com/mvdoc/gfusion)), but it still needs work as it requires a series of optimizers that are currently not implemented in Python packages. This could be a very good project for more advanced participants who are familiar with numerical computing and optimization, or want to learn more about it. 
 
-# [heudiconv](https://github.com/nipy/heudiconv) "upgrades"
+## [heudiconv](https://github.com/nipy/heudiconv) "upgrades"
 Yaroslav O. Halchenko & Matteo Visconti di Oleggio Castello
 
 We've been recently working on [heudiconv](https://github.com/nipy/heudiconv) to adapt it for our needs at the Dartmouth Brain Imaging Center. Heudiconv converts DICOMs into NIFTIs using configurable heuristics, and we adopted it to automatically convert the DICOMs from our scanner into BIDS format, in order to facilitate the use of BIDS apps and later sharing of datasets both within and outside our department. The main goal of this project would be to exploit the presence of the main developers at the hackathon (Satra Ghosh, Michael Hanke, Yarik, et al.) to introduce clean changes to the master branch that can be used by other sites, for example the monitoring tool we created to automatically convert DICOMs, or the numerous customizations (...breaking the API...) we added (see https://github.com/dartmouth-pbs/heudiconv/tree/enh-dbic2)
