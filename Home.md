@@ -173,3 +173,9 @@ Slacking on #mne-dcm
 Derek P. and whomever...
 
 Create a PyNets plugin that maps rsfMRI RSN nodes into dMRI space, runs network tractography, creates structural adj. matrix, and yields cross-correlative structural-functional graph metrics
+
+# ME-QC: Quality Control for Multi-Echo ICA Processed Data
+
+Elizabeth DuPre
+
+Building off the [MRI-QC](https://github.com/poldracklab/mriqc) framework, create quality control metrics for multi-echo ICA (ME-ICA) preprocessed data. 
