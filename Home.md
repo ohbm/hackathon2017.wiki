@@ -147,3 +147,9 @@ During this brainhack, we aim to extend Mindcontrol in the following ways:
 - Continue development of Nipype workflows to automatically prepare FreeSurfer output to be viewed within Mindcontrol.
 - Create workflows to re-run various FreeSurfer processing steps after manual inteventions have been made in Mindcontrol
 - Extend [documentation](https://github.com/akeshavan/mindcontrol_docs) to make it easier for other users to set up Mindcontrol for their own data
+
+# Nipype regression testing with neurodocker, Testkraut revival
+
+Dorota Jarecka, Satra Ghosh, ...
+
+Creating the framework for regression tests of nipype pipelines. The nipype pipelines will be run within docker containers created using [Neurodocker](https://github.com/kaczmarj/neurodocker). [DataLad](http://datalad.org/) will be used to archive expected output from the regression tests. Reviewing [Testkraut project](https://testkraut.readthedocs.io/en/latest/), the framework that can help to facilitate statistical analysis of test results.
