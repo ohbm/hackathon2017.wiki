@@ -12,7 +12,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [Machine learning tutorial](#machine-learning-tutorial)
 * [Multivariate analyses and resampling inference for neuroimaging in R (MARINeR)](multivariate-analyses-and-resampling-inference-for-neuroimaging-in-r-mariner)
 * [neuropredict](#neuropredict)
-AFNI interfaces in Nipype
+* [AFNI interfaces in Nipype] (#)
 * [](#)
 * [](#)
 * [](#)
