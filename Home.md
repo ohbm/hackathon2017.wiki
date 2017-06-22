@@ -193,4 +193,9 @@ Specific goals which are in progress:
 * Command line interface to download data and software requirements and execute the workflows in the cloud or on local machines (thanks to DataLad and NeuroDebian!)
 * Web front-end for Neuroscout. 
 
+# Mozilla [Working Open Workshop](https://whitakerlab.github.io/WOW-OHBM2017/) at OHBM2017
 
+* **Facilitator**: [Kirstie Whitaker](https://github.com/kirstiejane), twitter: [@kirstie_j](https://twitter.com/kirstie_j)
+* **Resource home page**: https://whitakerlab.github.io/WOW-OHBM2017
+* **Description**:  I'm finishing my 10 month fellowship as a Mozilla Fellow for Science and I'd love to share the amazong resources that I've benefitted from: Mozilla's Working Open Workshop. I'd love to have you join in! 😄 🎈 🍰
+  Everyone at the hackathon is already an open leader and I hope that I can help you level up your projects by sharing the experiences that Mozilla have supporting open leaders. You can find all the resources linked from the WOW-OHBM2017 [home page](https://whitakerlab.github.io/WOW-OHBM2017/).
