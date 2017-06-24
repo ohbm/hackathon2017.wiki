@@ -15,7 +15,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [DWIQC](#dwiqc)
 * [DueCredit](#duecredit)
 * [Expanding Mindcontrol - collaborative web based viewer for QC and editing FreeSurfer recons](#expanding-mindcontrol-collaborative-web-based-viewer-for-qc-and-editing-freesurfer-recons)
-* [Extension to PyNets pipeline: automated joint dMRI-rsfMRI network analysis](#extension-to-pynets-pipeline-automated-joint-dmri-rsfmri-network-analysis)
+* [PyNets pipeline: automated rsfMRI-dMRI network analysis](#pynets-pipeline-automated-rsfmri-dmri-network-analysis)
 * [heudiconv "upgrades"](#heudiconv-upgrades)
 * [Implementation of BIDS-model transformations in pybids](#implementation-of-bids-model-transformations-in-pybids)
 * [Machine learning tutorial](#machine-learning-tutorial)
@@ -205,11 +205,20 @@ There should be many interesting questions that come up along the way, to do wit
 
 Slacking on #mne-dcm
 
-## Extension to [PyNets pipeline](https://github.com/dpisner453/PyNets): automated joint dMRI-rsfMRI network analysis
+## [PyNets pipeline](https://github.com/dpisner453/PyNets): automated network analysis for rsfMRI-dMRI
 
-Derek P. and whomever...
+Derek P., Aki, Charles, Andrew, Dan
 
-Create a PyNets plugin that maps rsfMRI RSN nodes into dMRI space, runs network tractography, creates structural adj. matrix, and yields cross-correlative structural-functional graph metrics
+PyNets automates functional and diffusion-weighted MRI network analysis in python using the Networkx package.
+
+Problem: Network analysis packages for neuroimaging are not implemented in python, preventing them from using the power of nipype.
+
+Solution: In PyNets, we harness the power of nipype, nilearn, and networkx to automatically generate a range of graph theory metrics on a subject-by-subject basis.
+
+More specifically: PyNets utilizes nilearn and networkx tools in a nipype workflow to automatically generate rsfMRI networks (whole-brain, or RSN's like the DMN) based on a variety of atlas-defined parcellation schemes, and then automatically plot associated adjacency matrices, connectome visualizations, and extract the following graph theoretical measures from those networks (both binary and weighted undirected versions, with a user-defined thresholding):
+global efficiency, local efficiency, transitivity, degree assortativity coefficient, average clustering coefficient, average shortest path length, betweenness centrality, degree pearson correlation coefficient, number of cliques
+
+For more information on interpeting these measures, see: https://sites.google.com/site/bctnet/measures/list
 
 ## ME-QC: Quality Control for Multi-Echo ICA Processed Data
 
