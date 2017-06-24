@@ -254,7 +254,7 @@ lead to different solutions for each subject. The goal is to implement
 methodology that makes these individual-level maps comparable.
 * **TODO**: Documentation, tutorials, testing/validation
 
-## [BASC] : Bootstrap Analysis of Stable Clusters
+## [BASC] : Bootstrap Analysis of Stable Clusters (https://github.com/AkiNikolaidis/C-PAC/tree/BASC_refactor)
 
 Aki Nikolaidis & Pierre Bellec
 
