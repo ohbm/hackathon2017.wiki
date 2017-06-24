@@ -15,7 +15,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [DWIQC](#dwiqc)
 * [DueCredit](#duecredit)
 * [Expanding Mindcontrol - collaborative web based viewer for QC and editing FreeSurfer recons](#expanding-mindcontrol-collaborative-web-based-viewer-for-qc-and-editing-freesurfer-recons)
-* [PyNets pipeline: automated network analysis for rsfMRI-dMRI](#pynets-pipeline-automated-network-analysis-for-rsfMRI-dMRI)
+* [PyNets pipeline automated network analysis for rsfMRI-dMRI](#pynets-pipeline-automated-network-analysis-for-rsfMRI-dMRI)
 * [heudiconv "upgrades"](#heudiconv-upgrades)
 * [Implementation of BIDS-model transformations in pybids](#implementation-of-bids-model-transformations-in-pybids)
 * [Machine learning tutorial](#machine-learning-tutorial)
@@ -205,8 +205,8 @@ There should be many interesting questions that come up along the way, to do wit
 
 Slacking on #mne-dcm
 
-## [PyNets pipeline](https://github.com/dpisner453/PyNets): automated network analysis for rsfMRI-dMRI
-
+## [PyNets pipeline automated network analysis for rsfMRI-dMRI]
+https://github.com/dpisner453/PyNets 
 Derek P., Aki, Charles, Andrew, Dan
 
 PyNets automates functional and diffusion-weighted MRI network analysis in python using the Networkx package.
