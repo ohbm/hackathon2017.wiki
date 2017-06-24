@@ -31,6 +31,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [Simple Re-executable Publication - Part 2](#simple-re-executable-publication-part-2)
 * [TBN Python module to assist with "reactive" output](#tbn-python-module-to-assist-with-reactive-output)
 * [MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem](#mne-dcm-dynamic-causal-modelling-for-mne-and-the-nipy-ecosystem)
+*[BASC]
 
 ## Machine learning tutorial
 
