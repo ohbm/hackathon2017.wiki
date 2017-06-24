@@ -205,8 +205,8 @@ There should be many interesting questions that come up along the way, to do wit
 
 Slacking on #mne-dcm
 
-## [PyNets]
-Automated network analysis for rsfMRI-dMRI]
+## PyNets
+Automated network analysis for rsfMRI-dMRI
 https://github.com/dpisner453/PyNets 
 Derek P., Aki, Charles, Andrew, Dan
 
