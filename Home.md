@@ -15,7 +15,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [DWIQC](#dwiqc)
 * [DueCredit](#duecredit)
 * [Expanding Mindcontrol - collaborative web based viewer for QC and editing FreeSurfer recons](#expanding-mindcontrol-collaborative-web-based-viewer-for-qc-and-editing-freesurfer-recons)
-* [PyNets](#PyNets)
+* [PyNets](#pynets)
 * [heudiconv "upgrades"](#heudiconv-upgrades)
 * [Implementation of BIDS-model transformations in pybids](#implementation-of-bids-model-transformations-in-pybids)
 * [Machine learning tutorial](#machine-learning-tutorial)
