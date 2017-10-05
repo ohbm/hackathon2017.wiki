@@ -10,7 +10,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [Bidirectional jupyter widgets for neuroimaging and statistical visualisation](#bidirectional-jupyter-widgets-for-neuroimaging-and-statistical-visualisation)
 * [BIDS Derivatives for network neuroscience](#bids-derivatives-for-network-neuroscience)
 * [BIDS-ify BDPDB](#bids-ify-bdpdb)
-* [BloodArt](#bloodart)
+* [](#bloodart)
 * [Clowder](#clowder)
 * [CogFusion and gFusion](#cogfusion-and-gfusion)
 * [DWIQC](#dwiqc)
