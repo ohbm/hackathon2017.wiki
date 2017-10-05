@@ -264,11 +264,12 @@ Aki Nikolaidis & Pierre Bellec
 
 1- Outputting individual level parcellations for individual-level graph theoretical analysis in PyNets.
 
-2- Refactoring code to speed up BASC calculations.
+2- Refactoring code to speed up BASC calculations.  
 
-## BloodArt Showcasing the brain vasculature via art
+## BloodArt
 
-Estrid Jakobsen, AmanPreet Badhwar, Sophie Adler, Jonathan Lau, Ali Khan, Katie Bottenhorn, Andrew Doyle, Greg Kiar, Aki Nikolaidis, David Kennedy
+Estrid Jakobsen, AmanPreet Badhwar, Sophie Adler
+Additional Collaborators: Jonathan Lau, Ali Khan, Katie Bottenhorn, Andrew Doyle, Greg Kiar, Aki Nikolaidis, Julie Bates, David Kennedy
 
 Scientific measurements are often proxies for the biological processes we want to investigate, and neuroscientific tools are no exception. In the field of functional neuroimaging, we often refer to changes in brain activity when what we’re actually measuring are changes in the magnetic properties of blood flowing through the brain. While there is certainly value in the use of this particular proxy, it is important not to lose sight of the source of the signal. The discovery of how blood circulates throughout the body was perhaps the most significant medical breakthrough of the seventeenth century. Blood is what gives us life by connecting our hearts and our brains and is a common denominator for all humanity.
 
