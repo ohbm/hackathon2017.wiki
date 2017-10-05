@@ -266,7 +266,7 @@ Aki Nikolaidis & Pierre Bellec
 
 2- Refactoring code to speed up BASC calculations.
 
-## [BloodArt] Showcasing the brain vasculature via art
+## BloodArt Showcasing the brain vasculature via art
 
 Estrid Jakobsen, AmanPreet Badhwar, Sophie Adler, Jonathan Lau, Ali Khan, Katie Bottenhorn, Andrew Doyle, Greg Kiar, Aki Nikolaidis, David Kennedy
 
