@@ -32,7 +32,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [Simple Re-executable Publication - Part 2](#simple-re-executable-publication-part-2)
 * [TBN Python module to assist with "reactive" output](#tbn-python-module-to-assist-with-reactive-output)
 * [MNE-DCM: Dynamic Causal Modelling for MNE and the nipy ecosystem](#mne-dcm-dynamic-causal-modelling-for-mne-and-the-nipy-ecosystem)
-* [BASC](#Bootstrap Analysis of Stable Clusters)
+* [BASC](#Bootstrap-Analysis-of-Stable-Clusters)
 
 ## Machine learning tutorial
 
@@ -255,16 +255,13 @@ lead to different solutions for each subject. The goal is to implement
 methodology that makes these individual-level maps comparable.
 * **TODO**: Documentation, tutorials, testing/validation
 
-## [BASC] : Bootstrap Analysis of Stable Clusters (https://github.com/AkiNikolaidis/C-PAC/tree/BASC_refactor)
+## [BASC]: Bootstrap Analysis of Stable Clusters
 
 Aki Nikolaidis & Pierre Bellec
 
-* BASC is a technique that allows you to assess the stability of your functional image parcellations at the individual level by performing a circular block bootstrap over the timecourse. BASC also creates group level functional parcellations, and by bootstrapping across the individual-wise stability maps, allows you to assess how representative your group level maps are of the individuals in your cohort. Importantly, this method is wholly data derived and does not place group level constraints to extract the individual level parcels.
-* At BrainHack we are working on two features:
-
-1- Outputting individual level parcellations for individual-level graph theoretical analysis in PyNets.
-
-2- Refactoring code to speed up BASC calculations.  
+* **Project homepage**: https://github.com/AkiNikolaidis/C-PAC/tree/BASC_refactor
+* **Description**: BASC is a technique that allows you to assess the stability of your functional image parcellations at the individual level by performing a circular block bootstrap over the timecourse. BASC also creates group level functional parcellations, and by bootstrapping across the individual-wise stability maps, allows you to assess how representative your group level maps are of the individuals in your cohort. Importantly, this method is wholly data derived and does not place group level constraints to extract the individual level parcels.
+* **TODO**: At BrainHack we are working on two features: (1) Outputting individual level parcellations for individual-level graph theoretical analysis in PyNets. (2) Refactoring code to speed up BASC calculations.  
 
 ## BloodArt
 
